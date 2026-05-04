@@ -1,6 +1,8 @@
 # supergemma4-26b LoRA Fine-tuning
 
-`Jiunsong/supergemma4-26b-abliterated-multimodal`을 유튜브 영상 요약 태스크(`kim586w/hivideosum_training_dataset`)에 대해 LoRA로 파인튜닝하는 스크립트입니다.
+`Jiunsong/supergemma4-26b-abliterated-multimodal`을 유튜브 영상 요약 태스크에 대해 LoRA로 파인튜닝하는 스크립트입니다.
+
+학습 데이터셋은 HuggingFace Hub에서 확인할 수 있습니다: [kim586w/hivideosum_training_dataset](https://huggingface.co/datasets/kim586w/hivideosum_training_dataset)
 
 ---
 
@@ -106,7 +108,7 @@ training:
 | 키 | 기본값 | 설명 |
 |----|--------|------|
 | `model_id` | `Jiunsong/...` | 베이스 모델 HuggingFace ID |
-| `dataset_id` | `kim586w/hivideosum_training_dataset` | 학습 데이터셋 |
+| `dataset_id` | [`kim586w/hivideosum_training_dataset`](https://huggingface.co/datasets/kim586w/hivideosum_training_dataset) | 학습 데이터셋 |
 | `output_dir` | `./output` | 체크포인트 저장 경로 |
 | `lora.r` | `32` | LoRA rank |
 | `lora.alpha` | `64` | LoRA scaling (보통 r × 2) |
