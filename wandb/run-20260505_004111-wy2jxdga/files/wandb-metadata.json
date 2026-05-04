@@ -1,0 +1,43 @@
+{
+  "os":  "Linux-6.8.0-107-generic-x86_64-with-glibc2.39",
+  "python":  "CPython 3.11.15",
+  "startedAt":  "2026-05-04T15:41:11.242088Z",
+  "args":  [
+    "--config",
+    "config.yaml"
+  ],
+  "program":  "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py",
+  "codePath":  "train_lora.py",
+  "codePathLocal":  "train_lora.py",
+  "git":  {
+    "commit":  "e8cdb50be80f9e8feabfb64b31e174209b1991ca"
+  },
+  "email":  "kipyo39@gmail.com",
+  "root":  "/home/kipyokim/gemma_finetune_hivideosum",
+  "host":  "cloud-TinmUm",
+  "executable":  "/home/kipyokim/miniconda3/envs/gemma/bin/python",
+  "cpu_count":  16,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA A100 80GB PCIe",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "50867331072",
+      "used":  "41526480896"
+    }
+  },
+  "memory":  {
+    "total":  "202607497216"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA A100 80GB PCIe",
+      "memoryTotal":  "85899345920",
+      "cudaCores":  6912,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-5d985fff-e810-db25-a090-e680c4e80a62"
+    }
+  ],
+  "cudaVersion":  "12.8",
+  "writerId":  "nintknq7py970kil091nnd256hpukqt4"
+}

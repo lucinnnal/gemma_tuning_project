@@ -1,0 +1,37 @@
+2026-05-05 00:46:36,322 INFO    MainThread:9771 [wandb_setup.py:_flush():81] Current SDK version is 0.26.1
+2026-05-05 00:46:36,323 INFO    MainThread:9771 [wandb_setup.py:_flush():81] Configure stats pid to 9771
+2026-05-05 00:46:36,323 INFO    MainThread:9771 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-05-05 00:46:36,323 INFO    MainThread:9771 [wandb_init.py:setup_run_log_directory():723] Logging user logs to /home/kipyokim/gemma_finetune_hivideosum/wandb/run-20260505_004636-b0o9vrso/logs/debug.log
+2026-05-05 00:46:36,323 INFO    MainThread:9771 [wandb_init.py:setup_run_log_directory():724] Logging internal logs to /home/kipyokim/gemma_finetune_hivideosum/wandb/run-20260505_004636-b0o9vrso/logs/debug-internal.log
+2026-05-05 00:46:36,323 INFO    MainThread:9771 [wandb_init.py:init():850] calling init triggers
+2026-05-05 00:46:36,324 INFO    MainThread:9771 [wandb_init.py:init():855] wandb.init called with sweep_config: {}
+config: {'model_id': 'google/gemma-4-E2B', 'dataset_id': 'kim586w/hivideosum_training_dataset', 'lora/r': 32, 'lora/alpha': 64, 'lora/dropout': 0.05, 'lora/target_modules': 'model\\.language_model\\..*\\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)', 'training/num_train_epochs': 3, 'training/per_device_train_batch_size': 4, 'training/gradient_accumulation_steps': 2, 'training/learning_rate': 0.0002, 'training/lr_scheduler_type': 'cosine', 'training/warmup_ratio': 0.03, 'training/optim': 'adamw_torch_fused', 'training/max_seq_length': 20000, 'training/logging_steps': 5, 'training/save_strategy': 'epoch', 'training/save_total_limit': 2, 'training/bf16': True, 'training/gradient_checkpointing': True, 'training/packing': False, 'training/report_to': 'wandb', '_wandb': {}}
+2026-05-05 00:46:36,324 INFO    MainThread:9771 [wandb_init.py:init():898] starting backend
+2026-05-05 00:46:36,575 INFO    MainThread:9771 [wandb_init.py:init():913] sending inform_init request
+2026-05-05 00:46:37,091 INFO    MainThread:9771 [wandb_init.py:init():918] backend started and connected
+2026-05-05 00:46:37,095 INFO    MainThread:9771 [wandb_init.py:init():988] updated telemetry
+2026-05-05 00:46:37,106 INFO    MainThread:9771 [wandb_init.py:init():1011] communicating run to backend with 90.0 second timeout
+2026-05-05 00:47:37,321 WARNING MainThread:9771 [wandb_init.py:init():1595] [no run ID] interrupted
+Traceback (most recent call last):
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 1586, in init
+    run = wi.init(run_settings, run_config, run_printer)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/wandb/sdk/wandb_init.py", line 1022, in init
+    result = wait_with_progress(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/wandb/sdk/mailbox/wait_with_progress.py", line 24, in wait_with_progress
+    return wait_all_with_progress(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/wandb/sdk/mailbox/wait_with_progress.py", line 78, in wait_all_with_progress
+    return asyncer.run(progress_loop_with_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/wandb/sdk/lib/asyncio_manager.py", line 137, in run
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/concurrent/futures/_base.py", line 451, in result
+    self._condition.wait(timeout)
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/threading.py", line 327, in wait
+    waiter.acquire()
+KeyboardInterrupt
+2026-05-05 00:47:37,330 INFO    wandb-AsyncioManager-main:9771 [service_client.py:_forward_responses():134] Reached EOF.
+2026-05-05 00:47:37,331 INFO    wandb-AsyncioManager-main:9771 [mailbox.py:close():155] Closing mailbox, abandoning 1 handles.

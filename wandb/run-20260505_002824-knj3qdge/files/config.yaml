@@ -1,0 +1,108 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            sqb6omgame9mod5jbbojnefwsblccj6f:
+                args:
+                    - --config
+                    - config.yaml
+                codePath: train_lora.py
+                codePathLocal: train_lora.py
+                cpu_count: 16
+                cpu_count_logical: 16
+                cudaVersion: "12.8"
+                disk:
+                    /:
+                        total: "50867331072"
+                        used: "41529143296"
+                email: kipyo39@gmail.com
+                executable: /home/kipyokim/miniconda3/envs/gemma/bin/python
+                git:
+                    commit: e8cdb50be80f9e8feabfb64b31e174209b1991ca
+                gpu: NVIDIA A100 80GB PCIe
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 6912
+                      memoryTotal: "85899345920"
+                      name: NVIDIA A100 80GB PCIe
+                      uuid: GPU-5d985fff-e810-db25-a090-e680c4e80a62
+                host: cloud-TinmUm
+                memory:
+                    total: "202607497216"
+                os: Linux-6.8.0-107-generic-x86_64-with-glibc2.39
+                program: /home/kipyokim/gemma_finetune_hivideosum/train_lora.py
+                python: CPython 3.11.15
+                root: /home/kipyokim/gemma_finetune_hivideosum
+                startedAt: "2026-05-04T15:28:24.001167Z"
+                writerId: sqb6omgame9mod5jbbojnefwsblccj6f
+        m: []
+        python_version: 3.11.15
+        t:
+            "1":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 84
+                - 98
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+                - 84
+                - 98
+            "3":
+                - 16
+            "4": 3.11.15
+            "5": 0.26.1
+            "6": 5.7.0
+            "12": 0.26.1
+            "13": linux-x86_64
+dataset_id:
+    value: kim586w/hivideosum_training_dataset
+lora/alpha:
+    value: 64
+lora/dropout:
+    value: 0.05
+lora/r:
+    value: 32
+lora/target_modules:
+    value: model\.language_model\..*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)
+model_id:
+    value: google/gemma-4-E4B-it
+training/bf16:
+    value: true
+training/gradient_accumulation_steps:
+    value: 2
+training/gradient_checkpointing:
+    value: true
+training/learning_rate:
+    value: "2e-4"
+training/logging_steps:
+    value: 5
+training/lr_scheduler_type:
+    value: cosine
+training/max_seq_length:
+    value: 4096
+training/num_train_epochs:
+    value: 3
+training/optim:
+    value: adamw_torch_fused
+training/packing:
+    value: false
+training/per_device_train_batch_size:
+    value: 4
+training/report_to:
+    value: wandb
+training/save_strategy:
+    value: epoch
+training/save_total_limit:
+    value: 2
+training/warmup_ratio:
+    value: 0.03

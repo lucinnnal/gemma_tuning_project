@@ -1,0 +1,18 @@
+{"time":"2026-05-05T00:37:14.65937289+09:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-05-05T00:37:14.660064836+09:00","level":"INFO","msg":"stream: starting","core version":"0.26.1"}
+{"time":"2026-05-05T00:37:15.103613001+09:00","level":"INFO","msg":"stream: created new stream","id":"mxsyaagg"}
+{"time":"2026-05-05T00:37:15.103798487+09:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-05-05T00:37:15.104010995+09:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-05-05T00:37:15.104086523+09:00","level":"INFO","msg":"writer: started","stream_id":"mxsyaagg"}
+{"time":"2026-05-05T00:37:15.104136196+09:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-05-05T00:37:21.199036032+09:00","level":"INFO","msg":"filestream: sending request","total_files":0,"uploaded_len":1}
+{"time":"2026-05-05T00:37:21.667153737+09:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-05T00:37:36.200046225+09:00","level":"INFO","msg":"filestream: sending request","total_files":2,"events_offset":0,"events_lines":2,"console_offset":0,"console_lines":11,"uploaded_len":1}
+{"time":"2026-05-05T00:37:36.519708218+09:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-05T00:37:44.05054144+09:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-05-05T00:37:44.050940102+09:00","level":"INFO","msg":"filestream: sending request","total_files":2,"console_offset":10,"console_lines":29,"uploaded_len":3,"complete":true,"exit_code":1}
+{"time":"2026-05-05T00:37:44.392112226+09:00","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-05-05T00:37:44.392508438+09:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-05-05T00:37:44.39257383+09:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-05-05T00:37:44.392715369+09:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-05-05T00:37:44.39273557+09:00","level":"INFO","msg":"stream: all finished"}

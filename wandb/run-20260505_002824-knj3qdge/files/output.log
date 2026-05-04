@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Dataset size: 10
+Sample text (first 200 chars): <bos><|turn>system
+당신은 유튜브 영상을 보고 독자에게 생생하게 전달하는 콘텐츠 작가입니다.
+세 가지 입력(자막, 일반 댓글, 타임스탬프 댓글)을 소화하여 하나의 자연스러운 산문 요약을 작성합니다.
+
+[각 입력의 활용 방법]
+- 자막: 영상의 전체 흐름과 내용 파악에만 사용
+- 일반 댓글: 시청자들의 전반적인 반응과 여론 파악에만 사용
+- 타
+Loading weights: 100%|██████████████████████████████████████████████████| 2076/2076 [00:05<00:00, 396.30it/s]
+trainable params: 69,763,072 || all params: 8,010,863,904 || trainable%: 0.8709
+Traceback (most recent call last):
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 155, in <module>
+    main()
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 119, in main
+    args=SFTConfig(
+         ^^^^^^^^^^
+TypeError: SFTConfig.__init__() got an unexpected keyword argument 'max_seq_length'
