@@ -1,0 +1,47 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json: 5.14kB [00:00, 3.00MB/s]
+tokenizer_config.json: 2.10kB [00:00, 1.26MB/s]
+tokenizer.json: 100%|███████████████████████████████████████████████████| 32.2M/32.2M [00:01<00:00, 22.2MB/s]
+chat_template.jinja: 16.8kB [00:00, 10.0MB/s]
+README.md: 100%|█████████████████████████████████████████████████████████████| 379/379 [00:00<00:00, 530kB/s]
+data/train-00000-of-00001.parquet: 100%|███████████████████████████████████| 200k/200k [00:00<00:00, 474kB/s]
+Generating train split: 100%|████████████████████████████████████████| 10/10 [00:00<00:00, 655.24 examples/s]
+Map (num_proc=4): 100%|███████████████████████████████████████████████| 10/10 [00:21<00:00,  2.11s/ examples]
+Dataset size: 10
+Sample text (first 200 chars): <bos><|turn>system
+당신은 유튜브 영상을 보고 독자에게 생생하게 전달하는 콘텐츠 작가입니다.
+세 가지 입력(자막, 일반 댓글, 타임스탬프 댓글)을 소화하여 하나의 자연스러운 산문 요약을 작성합니다.
+
+[각 입력의 활용 방법]
+- 자막: 영상의 전체 흐름과 내용 파악에만 사용
+- 일반 댓글: 시청자들의 전반적인 반응과 여론 파악에만 사용
+- 타
+model.safetensors: 100%|████████████████████████████████████████████████| 16.0G/16.0G [02:45<00:00, 96.4MB/s]
+Loading weights: 100%|██████████████████████████████████████████████████| 2076/2076 [00:05<00:00, 391.73it/s]
+generation_config.json: 100%|████████████████████████████████████████████████| 208/208 [00:00<00:00, 289kB/s]
+Traceback (most recent call last):
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 155, in <module>
+    main()
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 111, in main
+    model = get_peft_model(model, lora_config)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/mapping_func.py", line 122, in get_peft_model
+    return MODEL_TYPE_TO_PEFT_MODEL_MAPPING[peft_config.task_type](
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/peft_model.py", line 1955, in __init__
+    super().__init__(model, peft_config, adapter_name, **kwargs)
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/peft_model.py", line 129, in __init__
+    self.base_model = cls(model, {adapter_name: peft_config}, adapter_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 315, in __init__
+    self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict)
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/tuners/tuners_utils.py", line 913, in inject_adapter
+    self._create_and_replace(
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/tuners/lora/model.py", line 269, in _create_and_replace
+    new_module = self._create_new_module(lora_config, adapter_name, target, device_map=device_map, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/peft/tuners/lora/model.py", line 424, in _create_new_module
+    raise ValueError(
+ValueError: Target module Gemma4ClippableLinear(
+  (linear): Linear(in_features=768, out_features=768, bias=False)
+) is not supported. Currently, only the following modules are supported: `torch.nn.Linear`, `torch.nn.Embedding`, `torch.nn.Conv1d`, `torch.nn.Conv2d`, `torch.nn.Conv3d`, `transformers.pytorch_utils.Conv1D`, `torch.nn.MultiheadAttention.`.

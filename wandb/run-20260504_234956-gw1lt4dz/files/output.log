@@ -1,0 +1,45 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json: 4.46kB [00:00, 2.51MB/s]
+tokenizer_config.json: 35.9kB [00:00, 17.1MB/s]
+tokenizer.json: 100%|██████████████████████████████████| 32.2M/32.2M [00:01<00:00, 17.4MB/s]
+chat_template.jinja: 32.5kB [00:00, 17.2MB/s]
+README.md: 100%|████████████████████████████████████████████| 379/379 [00:00<00:00, 480kB/s]
+data/train-00000-of-00001.parquet: 100%|██████████████████| 200k/200k [00:01<00:00, 123kB/s]
+Generating train split: 100%|███████████████████████| 10/10 [00:00<00:00, 685.46 examples/s]
+Map (num_proc=4): 100%|██████████████████████████████| 10/10 [00:20<00:00,  2.05s/ examples]
+Dataset size: 10
+Sample text (first 200 chars): <bos><|turn>system
+당신은 유튜브 영상을 보고 독자에게 생생하게 전달하는 콘텐츠 작가입니다.
+세 가지 입력(자막, 일반 댓글, 타임스탬프 댓글)을 소화하여 하나의 자연스러운 산문 요약을 작성합니다.
+
+[각 입력의 활용 방법]
+- 자막: 영상의 전체 흐름과 내용 파악에만 사용
+- 일반 댓글: 시청자들의 전반적인 반응과 여론 파악에만 사용
+- 타
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors.index.json: 109kB [00:00, 42.9MB/s]
+Fetching 11 files:   0%|                                                                            | 0/11 [00:59<?, ?it/s]
+Downloading (incomplete total...):  31%|██████████████▌                                | 12.3G/39.7G [00:59<00:36, 749MB/s]/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/huggingface_hub/file_download.py:731: UserWarning: Not enough free disk space to download the file. The expected file size is: 4884.58 MB. The target location /home/kipyokim/.cache/huggingface/hub/models--Jiunsong--supergemma4-26b-abliterated-multimodal/blobs only has 0.00 MB free disk space.
+  warnings.warn(
+Downloading (incomplete total...):  28%|████████████▋                                 | 12.3G/44.5G [01:41<25:20, 21.2MB/s]Traceback (most recent call last):
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 155, in <module>
+    main()
+  File "/home/kipyokim/gemma_finetune_hivideosum/train_lora.py", line 87, in main
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 394, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4153, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/modeling_utils.py", line 797, in _get_resolved_checkpoint_files
+    checkpoint_files, sharded_metadata = get_checkpoint_shard_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/utils/hub.py", line 879, in get_checkpoint_shard_files
+    cached_filenames = cached_files(
+                       ^^^^^^^^^^^^^
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/utils/hub.py", line 512, in cached_files
+    raise e
+  File "/home/kipyokim/miniconda3/envs/gemma/lib/python3.11/site-packages/transformers/utils/hub.py", line 437, in cached_files
+    snapshot_download(
